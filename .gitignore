@@ -1,0 +1,15 @@
+# Your study material stays on your computer
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.epub
+
+# AnythingLLM data (documents and chat history)
+anythingllm-storage/
+storage/
+
+# System files
+Thumbs.db
+.DS_Store
